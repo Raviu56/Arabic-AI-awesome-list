@@ -213,6 +213,10 @@ https://github.com/abdelrahmaan/Hadith-Data-Sets
 https://github.com/RiadKatby/machine-learning-models
 
 
+مشكال: لتشكيل النصوص العربية
+
+https://github.com/linuxscout/mishkal
+
 
 
 
