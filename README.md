@@ -1,7 +1,7 @@
 # الذكاء الصناعي - اللغة العربية - يهدف ليكون مرجعاً متكاملا لكل باحث ومطور ومستخدم لتقنيات الذكاء الصناعي المتعلقة باللغة العربية
 
-# Arabic-AI-awsome-list
-An awsome list of Arabic language AI related stuff
+# Arabic-AI-awesome-list
+An awesome list of Arabic language AI related stuff
 
 Contribution through pull requests is welcome :)
 
