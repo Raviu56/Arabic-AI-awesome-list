@@ -232,3 +232,10 @@ https://github.com/xhluca/dl-translate
 
 https://github.com/JaidedAI/EasyOCR
 
+
+
+إعادة صياغة مستندات DOCX وPPTX باللغة الأصلية بما فيها العربية (35 لغة؛ إعادة كتابة أصلية وليست ترجمة آلية) — HumanPen / مهارة مفتوحة المصدر
+
+https://humanpen.net
+
+https://github.com/humanpen/humanpen-skill
